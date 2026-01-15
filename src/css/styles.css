@@ -1119,3 +1119,120 @@ img {
         text-align: center;
     }
 }
+/* --- LEGAL PAGES STYLES --- */
+.pages {
+    padding: 160px 0 100px;
+    /* Отступ сверху, чтобы не перекрывал хедер */
+    min-height: 80vh;
+    line-height: 1.8;
+}
+
+.pages h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 40px;
+    line-height: 1.1;
+}
+
+.pages h2 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--secondary);
+    margin: 50px 0 20px;
+    border-left: 4px solid var(--accent);
+    padding-left: 20px;
+}
+
+.pages p {
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.pages__list {
+    margin: 30px 0;
+    padding-left: 20px;
+}
+
+.pages__list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 15px;
+    color: var(--text-muted);
+}
+
+.pages__list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.pages__list strong {
+    color: var(--text-main);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.link-accent {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: underline;
+    transition: var(--transition);
+}
+
+.link-accent:hover {
+    color: var(--secondary);
+    text-shadow: 0 0 10px var(--secondary);
+}
+
+@media (max-width: 768px) {
+    .pages {
+        padding-top: 120px;
+    }
+
+    .pages h1 {
+        font-size: 1.8rem;
+    }
+}
+/* Дополнения к стилям юридических страниц */
+
+.pages__label {
+    display: block;
+    color: var(--accent);
+    /* Лаймовый акцент для названий блоков */
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.pages__content p {
+    margin-bottom: 35px;
+    /* Увеличенный отступ для лучшей читаемости */
+}
+
+.pages__alert {
+    background: rgba(255, 77, 77, 0.05);
+    /* Легкий красный оттенок для предупреждения */
+    border: 1px solid rgba(255, 77, 77, 0.2);
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.pages__alert .pages__label {
+    color: #ff4d4d;
+    /* Красный цвет для заголовка риска */
+}
+
+/* Эффект при наведении на параграфы */
+.pages__content p:hover .pages__label {
+    color: var(--secondary);
+    transition: var(--transition);
+}

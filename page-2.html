@@ -5,28 +5,46 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Page 2</title>
-    <link rel="stylesheet" crossorigin href="/axion-cube/assets/styles-guStct1H.css">
+    <link rel="stylesheet" crossorigin href="/axion-cube/assets/styles-oFE5Iv8h.css">
   </head>
   <body>
     <header class="header">
-  <div class="container">
+  <div class="container header__container">
+    <a href="/" class="logo">
+      <span class="logo__icon"></span>
+      <span class="logo__text">Axion-Cube</span>
+    </a>
+
     <nav class="nav">
-      <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="{=$icon-path}"></use>
-        </svg>
-      </a>
-      <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-act}" href="./page-2.html">Page 2</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-curr}" href="./page-3.html">Page 3</a>
-        </li>
+      <ul class="nav__list">
+        <li><a href="#hero" class="nav__link">Главная</a></li>
+        <li><a href="#innovations" class="nav__link">Инновации</a></li>
+        <li><a href="#courses" class="nav__link">Курсы</a></li>
+        <li><a href="#ecosystem" class="nav__link">Экосистема</a></li>
+        <li><a href="#about" class="nav__link">О платформе</a></li>
       </ul>
     </nav>
+
+    <div class="header__actions">
+      <a href="#contact" class="btn btn--outline">Связаться</a>
+      <button class="burger" id="burger">
+        <span></span>
+      </button>
+    </div>
   </div>
 </header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav class="mobile-nav">
+    <ul class="mobile-nav__list">
+      <li><a href="#hero" class="mobile-nav__link">Главная</a></li>
+      <li><a href="#innovations" class="mobile-nav__link">Инновации</a></li>
+      <li><a href="#courses" class="mobile-nav__link">Курсы</a></li>
+      <li><a href="#ecosystem" class="mobile-nav__link">Экосистема</a></li>
+      <li><a href="#about" class="mobile-nav__link">О платформе</a></li>
+      <li><a href="#contact" class="btn btn--primary">Связаться</a></li>
+    </ul>
+  </nav>
+</div>
 
 
     <main>
@@ -38,20 +56,63 @@
     </main>
 
     <footer class="footer">
-  <div class="container">
-    <p class="footer-desc">
-      Made with ✨ by
-      <a
-        class="footer-link"
-        href="https://goit.global/ua/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT team
+  <div class="container footer__grid">
+    <div class="footer__col footer__col--info">
+      <a href="/" class="logo logo--footer">
+        <span class="logo__icon"></span>
+        <span class="logo__text">Axion-Cube</span>
       </a>
-    </p>
+      <p class="footer__description">
+        Переосмыслите подход к развитию. Платформа года для тех, кто хочет понимать технологии будущего уже сегодня.
+      </p>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">Меню</h4>
+      <ul class="footer__links">
+        <li><a href="#hero">Главная</a></li>
+        <li><a href="#innovations">Инновации</a></li>
+        <li><a href="#courses">Курсы</a></li>
+        <li><a href="#ecosystem">Экосистема</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">Документы</h4>
+      <ul class="footer__links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookie Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="return.html">Return Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="personal-data-policy.html">Data Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">Контакты</h4>
+      <ul class="footer__contact-list">
+        <li>
+          <i data-lucide="phone" class="footer__icon"></i>
+          <a href="tel:+442079460123">+44 20 7946 0123</a>
+        </li>
+        <li>
+          <i data-lucide="mail" class="footer__icon"></i>
+          <a href="mailto:support@axion-cube.fit">support@axion-cube.fit</a>
+        </li>
+        <li>
+          <i data-lucide="map-pin" class="footer__icon"></i>
+          <span>22 Bishopsgate, London, EC2N 4AJ, UK</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="footer__bottom">
+      <p>© 2026 Axion-Cube. Предложение активно в странах ЕС и Великобритании.</p>
+    </div>
   </div>
 </footer>
-
   </body>
 </html>

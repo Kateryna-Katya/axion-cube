@@ -1,56 +1,451 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/axion-cube/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Axion-Cube | Инновации на пальцах</title>
+  <meta name="description" content="Образовательная платформа о технологиях будущего">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
     <script type="module" crossorigin src="/axion-cube/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/axion-cube/assets/styles-guStct1H.css">
+    <link rel="stylesheet" crossorigin href="/axion-cube/assets/styles-oFE5Iv8h.css">
   </head>
   <body>
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
     <header class="header">
-  <div class="container">
+  <div class="container header__container">
+    <a href="/" class="logo">
+      <span class="logo__icon"></span>
+      <span class="logo__text">Axion-Cube</span>
+    </a>
+
     <nav class="nav">
-      <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="{=$icon-path}"></use>
-        </svg>
-      </a>
-      <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-act}" href="./page-2.html">Page 2</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-curr}" href="./page-3.html">Page 3</a>
-        </li>
+      <ul class="nav__list">
+        <li><a href="#hero" class="nav__link">Главная</a></li>
+        <li><a href="#innovations" class="nav__link">Инновации</a></li>
+        <li><a href="#courses" class="nav__link">Курсы</a></li>
+        <li><a href="#ecosystem" class="nav__link">Экосистема</a></li>
+        <li><a href="#about" class="nav__link">О платформе</a></li>
       </ul>
     </nav>
+
+    <div class="header__actions">
+      <a href="#contact" class="btn btn--outline">Связаться</a>
+      <button class="burger" id="burger">
+        <span></span>
+      </button>
+    </div>
   </div>
 </header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav class="mobile-nav">
+    <ul class="mobile-nav__list">
+      <li><a href="#hero" class="mobile-nav__link">Главная</a></li>
+      <li><a href="#innovations" class="mobile-nav__link">Инновации</a></li>
+      <li><a href="#courses" class="mobile-nav__link">Курсы</a></li>
+      <li><a href="#ecosystem" class="mobile-nav__link">Экосистема</a></li>
+      <li><a href="#about" class="mobile-nav__link">О платформе</a></li>
+      <li><a href="#contact" class="btn btn--primary">Связаться</a></li>
+    </ul>
+  </nav>
+</div>
 
 
     <main>
       <!-- Loads the specified .html file -->
-      
+      <section class="hero" id="hero">
+    <div class="hero__bg">
+        <div class="hero__circle hero__circle--1"></div>
+        <div class="hero__circle hero__circle--2"></div>
+    </div>
+
+    <div class="container hero__container">
+        <div class="hero__content">
+            <div class="hero__badge" data-aos="fade-down">
+                <span>Платформа года</span>
+            </div>
+
+            <h1 class="hero__title" id="hero-title">
+                Технологии нового поколения — доступно каждому
+            </h1>
+
+            <p class="hero__subtitle">
+                Axion-Cube — это образовательная платформа, где сложные инновации становятся понятными. Постройте
+                карьеру, которая работает на вас, используя передовую цифровую инфраструктуру.
+            </p>
+
+            <div class="hero__actions">
+                <a href="#contact" class="btn btn--primary">Начать сейчас</a>
+                <a href="#innovations" class="btn btn--link">
+                    Узнать детали
+                    <i data-lucide="arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero__visual">
+            <div class="cube-wrapper">
+                <div class="cube">
+                    <div class="cube__face cube__face--front"></div>
+                    <div class="cube__face cube__face--back"></div>
+                    <div class="cube__face cube__face--right"></div>
+                    <div class="cube__face cube__face--left"></div>
+                    <div class="cube__face cube__face--top"></div>
+                    <div class="cube__face cube__face--bottom"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="about" id="about">
+    <div class="container">
+        <div class="about__header reveal">
+            <h2 class="section-title">Переосмыслите подход к развитию</h2>
+            <p class="section-subtitle">Мы создали экосистему, где инновации становятся вашим преимуществом, а не
+                сложностью.</p>
+        </div>
+
+        <div class="about__grid">
+            <div class="about-card reveal">
+                <div class="about-card__icon">
+                    <i data-lucide="cpu"></i>
+                </div>
+                <h3 class="about-card__title">AI-инструменты</h3>
+                <p class="about-card__text">Используйте решения, которые меняют правила игры. Мы обучаем работе с
+                    нейросетями для реальных задач бизнеса и жизни.</p>
+                <div class="about-card__glow"></div>
+            </div>
+
+            <div class="about-card reveal">
+                <div class="about-card__icon">
+                    <i data-lucide="layers"></i>
+                </div>
+                <h3 class="about-card__title">Стратегия роста</h3>
+                <p class="about-card__text">Пошаговый путь, понятный каждому. От фундаментальных знаний до внедрения
+                    сложных цифровых инфраструктур.</p>
+                <div class="about-card__glow"></div>
+            </div>
+
+            <div class="about-card reveal">
+                <div class="about-card__icon">
+                    <i data-lucide="zap"></i>
+                </div>
+                <h3 class="about-card__title">Быстрый старт</h3>
+                <p class="about-card__text">Удобная адаптация без сложностей. Подключение к платформе и доступ к первым
+                    практикам занимает меньше 2 минут.</p>
+                <div class="about-card__glow"></div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="advantages" id="innovations">
+    <div class="container">
+        <div class="advantages__wrapper">
+            <div class="advantages__content reveal">
+                <h2 class="section-title">Цифры, которые <span class="text-gradient">говорят за себя</span></h2>
+                <p class="section-subtitle">Мы не просто учим теории. Мы создаем среду, где технология нового поколения
+                    становится вашим ежедневным инструментом.</p>
+
+                <ul class="advantages__list">
+                    <li class="advantage-item">
+                        <i data-lucide="check-circle" class="advantage-item__icon"></i>
+                        <span>Методологии, доказавшие эффективность</span>
+                    </li>
+                    <li class="advantage-item">
+                        <i data-lucide="check-circle" class="advantage-item__icon"></i>
+                        <span>Экспертная поддержка на всех этапах</span>
+                    </li>
+                    <li class="advantage-item">
+                        <i data-lucide="check-circle" class="advantage-item__icon"></i>
+                        <span>Доступ к платформе открыт 24/7</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="advantages__stats">
+                <div class="stat-card reveal">
+                    <div class="stat-card__value" data-target="98">0</div>
+                    <div class="stat-card__label">Успешных кейсов (%)</div>
+                </div>
+                <div class="stat-card stat-card--accent reveal">
+                    <div class="stat-card__value" data-target="15">0</div>
+                    <div class="stat-card__label">AI-инструментов</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-card__value" data-target="12">0</div>
+                    <div class="stat-card__label">Курсов (к+)</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-card__value" data-target="24">0</div>
+                    <div class="stat-card__label">Часа на старт</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="courses" id="courses">
+    <div class="container">
+        <div class="courses__grid">
+            <div class="courses__info reveal">
+                <div class="hero__badge"><span>Ваш путь роста</span></div>
+                <h2 class="section-title">Практики, применимые <span class="text-gradient">уже сегодня</span></h2>
+                <p class="section-subtitle">Мы разработали пошаговую систему, которая превращает сложные технологические
+                    концепты в понятные рабочие инструменты.</p>
+
+                <div class="courses__cta">
+                    <p>Хотите узнать больше о методологии?</p>
+                    <a href="#contact" class="btn btn--outline">Бесплатная консультация</a>
+                </div>
+            </div>
+
+            <div class="courses__program reveal">
+                <div class="accordion">
+                    <div class="accordion__item active">
+                        <div class="accordion__header">
+                            <span class="accordion__number">01</span>
+                            <h3 class="accordion__title">Фундамент цифровой эпохи</h3>
+                            <i data-lucide="chevron-down" class="accordion__icon"></i>
+                        </div>
+                        <div class="accordion__content">
+                            <p>Разбираемся в архитектуре современных технологий. Как работает передовая цифровая
+                                инфраструктура и почему старые методы больше не эффективны.</p>
+                            <ul class="accordion__list">
+                                <li>Введение в AI-экосистемы</li>
+                                <li>Анализ рынка технологий 2026</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <div class="accordion__header">
+                            <span class="accordion__number">02</span>
+                            <h3 class="accordion__title">AI-инструменты для задач</h3>
+                            <i data-lucide="chevron-down" class="accordion__icon"></i>
+                        </div>
+                        <div class="accordion__content">
+                            <p>Глубокое погружение в AI-инструменты для реальных задач. Постройте карьеру, которая
+                                работает на вас, делегируя рутину алгоритмам.</p>
+                            <ul class="accordion__list">
+                                <li>Автоматизация бизнес-процессов</li>
+                                <li>Генеративные модели в дизайне и коде</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <div class="accordion__header">
+                            <span class="accordion__number">03</span>
+                            <h3 class="accordion__title">Стратегия масштабирования</h3>
+                            <i data-lucide="chevron-down" class="accordion__icon"></i>
+                        </div>
+                        <div class="accordion__content">
+                            <p>Учимся внедрять инновации на уровне проектов. Стратегия роста на базе инноваций и
+                                управление цифровыми активами.</p>
+                            <ul class="accordion__list">
+                                <li>Управление AI-командами</li>
+                                <li>Масштабирование через тех-стек</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="ecosystem" id="ecosystem">
+    <div class="container">
+        <div class="ecosystem__header reveal">
+            <div class="hero__badge"><span>Инфраструктура</span></div>
+            <h2 class="section-title">Больше чем <span class="text-gradient">просто обучение</span></h2>
+            <p class="section-subtitle">Мы создали передовую цифровую инфраструктуру, где каждый элемент работает на ваш
+                результат.</p>
+        </div>
+
+        <div class="ecosystem__grid">
+            <div class="eco-card eco-card--large reveal">
+                <div class="eco-card__content">
+                    <h3 class="eco-card__title">Global Community</h3>
+                    <p class="eco-card__text">Доступ к закрытому клубу инноваторов из Европы и Великобритании. Решения,
+                        которые меняют правила игры, рождаются здесь.</p>
+                    <div class="eco-card__tags">
+                        <span class="tag">#Networking</span>
+                        <span class="tag">#UK_Tech</span>
+                    </div>
+                </div>
+                <div class="eco-card__image">
+                    <i data-lucide="users" size="120"></i>
+                </div>
+            </div>
+
+            <div class="eco-card reveal">
+                <div class="eco-card__icon"><i data-lucide="briefcase"></i></div>
+                <h3 class="eco-card__title">Центр карьеры</h3>
+                <p class="eco-card__text">Постройте карьеру, которая работает на вас. Помогаем с трудоустройством в
+                    технологические стартапы.</p>
+            </div>
+
+            <div class="eco-card reveal">
+                <div class="eco-card__icon"><i data-lucide="book-open"></i></div>
+                <h3 class="eco-card__title">База знаний</h3>
+                <p class="eco-card__text">Эксклюзивные материалы по AI и инновациям, обновляемые еженедельно.</p>
+            </div>
+
+            <div class="eco-card eco-card--wide reveal">
+                <div class="eco-card__content">
+                    <h3 class="eco-card__title">Axion Lab</h3>
+                    <p class="eco-card__text">Тестируйте AI-инструменты для реальных задач в нашей песочнице без
+                        необходимости сложной настройки.</p>
+                </div>
+                <div class="eco-card__icon-float">
+                    <i data-lucide="flask-conical"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact__grid">
+            <div class="contact__info reveal">
+                <h2 class="section-title">Запросить <span class="text-gradient">доступ</span></h2>
+                <p class="section-subtitle">Оставьте заявку на бесплатную консультацию. Наш эксперт свяжется с вами в
+                    течение 24 часов.</p>
+
+                <div class="contact__details">
+                    <div class="contact__item">
+                        <span class="contact__label">Локация</span>
+                        <span class="contact__value">London, United Kingdom</span>
+                    </div>
+                    <div class="contact__item">
+                        <span class="contact__label">Email</span>
+                        <a href="mailto:support@axion-cube.fit" class="contact__value">support@axion-cube.fit</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact__form-wrapper reveal">
+                <form class="form" id="contact-form">
+                    <div class="form__group">
+                        <input type="text" name="name" class="form__input" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" name="email" class="form__input" placeholder="Email адрес" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="tel" name="phone" id="phone-input" class="form__input"
+                            placeholder="Телефон (только цифры)" required>
+                        <span class="form__error" id="phone-error">Допустимы только цифры</span>
+                    </div>
+
+                    <div class="form__captcha">
+                        <label class="form__label">Решите пример: <span id="captcha-question"></span></label>
+                        <input type="number" id="captcha-answer" class="form__input" placeholder="Ответ" required>
+                    </div>
+
+                    <div class="form__checkbox">
+                        <input type="checkbox" id="agree" required>
+                        <label for="agree">Согласен с <a href="personal-data-policy.html">политикой обработки
+                                данных</a></label>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+                        <span>Отправить заявку</span>
+                    </button>
+                </form>
+
+                <div class="form-success" id="success-msg">
+                    <div class="form-success__content">
+                        <i data-lucide="check-circle"></i>
+                        <h3>Заявка принята!</h3>
+                        <p>Мы свяжемся с вами в ближайшее время.</p>
+                        <button class="btn btn--outline" onclick="resetForm()">Вернуться</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
     </main>
 
     <footer class="footer">
-  <div class="container">
-    <p class="footer-desc">
-      Made with ✨ by
-      <a
-        class="footer-link"
-        href="https://goit.global/ua/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT team
+  <div class="container footer__grid">
+    <div class="footer__col footer__col--info">
+      <a href="/" class="logo logo--footer">
+        <span class="logo__icon"></span>
+        <span class="logo__text">Axion-Cube</span>
       </a>
-    </p>
+      <p class="footer__description">
+        Переосмыслите подход к развитию. Платформа года для тех, кто хочет понимать технологии будущего уже сегодня.
+      </p>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">Меню</h4>
+      <ul class="footer__links">
+        <li><a href="#hero">Главная</a></li>
+        <li><a href="#innovations">Инновации</a></li>
+        <li><a href="#courses">Курсы</a></li>
+        <li><a href="#ecosystem">Экосистема</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">Документы</h4>
+      <ul class="footer__links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookie Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="return.html">Return Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="personal-data-policy.html">Data Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__title">Контакты</h4>
+      <ul class="footer__contact-list">
+        <li>
+          <i data-lucide="phone" class="footer__icon"></i>
+          <a href="tel:+442079460123">+44 20 7946 0123</a>
+        </li>
+        <li>
+          <i data-lucide="mail" class="footer__icon"></i>
+          <a href="mailto:support@axion-cube.fit">support@axion-cube.fit</a>
+        </li>
+        <li>
+          <i data-lucide="map-pin" class="footer__icon"></i>
+          <span>22 Bishopsgate, London, EC2N 4AJ, UK</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="footer__bottom">
+      <p>© 2026 Axion-Cube. Предложение активно в странах ЕС и Великобритании.</p>
+    </div>
   </div>
 </footer>
-
-
+    <div class="cookie-popup" id="cookie-popup">
+      <div class="cookie-popup__content">
+        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.html">Cookie
+            политике</a>.</p>
+        <button class="btn btn--accent btn--sm" id="cookie-accept">Принять</button>
+      </div>
+    </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
   </body>
 </html>
